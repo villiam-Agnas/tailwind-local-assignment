@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import "tailwindcss-animated";
+
+@theme {
+  --color-company-primary: #598392;
+  --color-company-secondary: #124559;
+  --color-company-text: #01161E;
+  --color-company-secondary-text: #EFF6E0;
+  --color-company-primary-dark: #124559;
+  --color-company-text-dark: #EFF6E0;
+}
